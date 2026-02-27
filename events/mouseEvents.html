@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Mouse Events Example</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    .box {
+      width: 300px;
+      height: 200px;
+      background: #f2f2f2;
+      border: 2px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .log {
+      background: #000;
+      color: #0f0;
+      padding: 10px;
+      height: 200px;
+      overflow-y: auto;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>🖱️ Mouse Events Demo</h2>
+
+  <div class="box" id="box">
+    Hover / Click Me
+  </div>
+
+  <div class="log" id="log"></div>
+
+  <script>
+    const box = document.getElementById("box");
+    const log = document.getElementById("log");
+
+    function print(event) {
+      log.innerHTML += event + "<br>";
+      log.scrollTop = log.scrollHeight;
+    }
+
+    const handledoubleclick = () => {
+      print("double click");
+    };
+
+    box.addEventListener("click", () => print("click"));
+    // box.addEventListener("dblclick", handledoubleclick);
+    box.ondblclick = () => print("double click");
+    box.addEventListener("mousedown", () => print("mouse down"));
+    box.addEventListener("mouseup", () => print("mouse up"));
+    box.addEventListener("mousemove", () => print("mouse move"));
+    box.addEventListener("mouseenter", () => print("mouse enter"));
+    box.addEventListener("mouseleave", () => print("mouse leave"));
+    box.addEventListener("mouseover", () => print("mouse over"));
+    box.addEventListener("mouseout", () => print("mouse out"));
+    box.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      print("right click (context menu)");
+    });
+    box.addEventListener("wheel", () => print("mouse wheel"));
+
+    // document .classList.add("box"); //to add class
+  </script>
+
+</body>
+
+</html>

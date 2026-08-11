@@ -56,7 +56,7 @@
 
 // for (let item of fruits) {
 //   console.log(item);
-// }
+// } // apple, orange, mango, grapes, banana
 
 // for (let item = 0; item < fruits.length; item++) {
 //   console.log(fruits[item]);
@@ -67,7 +67,7 @@
 
 // for (let item in fruits) {
 //   console.log(item);
-// }
+// } // 0, 1, 2, 3, 4 (index of array)
 
 // ? 3: forEach Method
 //* The arr.forEach() method calls the provided/callback function once for each element of the array. The provided function may perform any kind of operation on the elements of the given array.

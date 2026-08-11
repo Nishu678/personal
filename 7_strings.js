@@ -318,7 +318,7 @@ const pangramChecker = (str) => {
   const values = inputArr.filter(
     (curElem) =>
       curElem.charCodeAt() >= "a".charCodeAt() &&
-      curElem.charCodeAt() <= "z".charCodeAt()
+      curElem.charCodeAt() <= "z".charCodeAt(),
   );
   // console.log(values);
 
